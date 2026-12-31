@@ -10,7 +10,8 @@ Spelet hittar sedan nya versioner själv och uppdateras från startskärmen. Fil
 
 ## Källor
 
-- Leksand: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, Overture Maps Foundation och Microsoft Global ML Building Footprints, [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Trädhöjder: Meta och World Resources Institute, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Innehåller modifierade Copernicus Sentinel-data 2026.
+Spelet innehåller Port Norden, som är påhittat, och Manhattan.
+
 - Manhattan: NYC Open Data, City of New York.
 - Spelmotor: [Godot](https://godotengine.org/license).
 
